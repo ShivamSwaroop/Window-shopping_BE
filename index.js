@@ -23,7 +23,7 @@ app.get("/", (req, res)=> {
     return res.send("the server is running");
 })
 
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 8080;
 
 app.listen(PORT, ()=> {
     console.log(`server is running on port ${PORT}`)
